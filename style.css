@@ -1,0 +1,22 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+body{
+    background: #0a0f1c;
+    font-family: 'Inter', sans-serif;
+    display: flex; align-items: center; justify-content: center; 
+    min-height: 100vh;
+}
+
+.clock-container{
+    background:linear-gradient(135deg, #0f172a, #1e293b);
+    padding: 32px 48px; border-radius: 20px; text-align: center; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.time{
+    font-size: 64px; font-weight: 700; color:#ffffff; letter-spacing: 2px;
+
+}
+.date{
+    font-size: 20px; color:#94a3b8; margin-top: 12px;
+}
